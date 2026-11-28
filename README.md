@@ -1,5 +1,5 @@
 
-# XIS Technical Assessment — Phone Box Measurement Pipeline
+#Phone Box Measurement Pipeline
 
 An end-to-end computer vision pipeline that calibrates a camera to remove
 lens distortion, trains a custom U-Net segmentation model on a self-collected
